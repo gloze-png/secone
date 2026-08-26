@@ -291,7 +291,7 @@ export const projectStyles = {
   pageSubtitle: "mt-2 text-zinc-400",
 
   // Projects grid
-  projectsGrid: "grid grid-cols-1 gap-8 md:grid-cols-1 lg:grid-cols-2 xl:grid-cols-3",
+  projectsGrid: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6",
 
   // Project card
   projectCard: "group relative h-full overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/50 transition-all duration-300 hover:border-zinc-700 hover:bg-zinc-900 hover:shadow-2xl hover:shadow-zinc-950/50",
