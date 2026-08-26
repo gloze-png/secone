@@ -1,7 +1,164 @@
-export default function Tools(){
-    return(
-        <main>
+"use client";
 
-        </main>
+import Link from "next/link";
+import Image from "next/image";
+import { CometCard } from "@/app/component/ui/comet-card";
+// Adjust import path based on where you placed dummyStyles.js
+import { toolsPageStyles } from "@/public/dummyStyles";
+
+interface Tool {
+  name: string;
+  category: string;
+  icon: string;
+  href: string;
+}
+
+const tools: Tool[] = [
+  {
+    name: "Cursor",
+    category: "IDE",
+    icon: "/cursor.webp",
+    href: "https://cursor.sh",
+  },
+  {
+    name: "ChatGPT",
+    category: "Productivity",
+    icon: "/chatgpt.webp",
+    href: "https://chat.openai.com",
+  },
+  {
+    name: "Notion",
+    category: "Productivity",
+    icon: "/notion.webp",
+    href: "https://notion.so",
+  },
+  {
+    name: "PyCharm",
+    category: "IDE",
+    icon: "/pycharm.webp",
+    href: "https://jetbrains.com/pycharm",
+  },
+  {
+    name: "VS Code",
+    category: "IDE",
+    icon: "/vscode.webp",
+    href: "https://code.visualstudio.com",
+  },
+  {
+    name: "Slack",
+    category: "Communication",
+    icon: "/slack.webp",
+    href: "https://slack.com",
+  },
+  {
+    name: "Medium",
+    category: "Writing",
+    icon: "/medium.webp",
+    href: "https://medium.com",
+  },
+  {
+    name: "Android Studio",
+    category: "IDE",
+    icon: "/android.webp",
+    href: "https://developer.android.com/studio",
+  },
+  {
+    name: "Claude AI",
+    category: "Productivity",
+    icon: "/claude.webp",
+    href: "https://claude.ai",
+  },
+  {
+    name: "Hugging Face",
+    category: "AI Platform",
+    icon: "/huggingface.webp",
+    href: "https://huggingface.co",
+  },
+  {
+    name: "Gemini",
+    category: "Productivity",
+    icon: "/gemini.webp",
+    href: "https://gemini.google.com",
+  },
+  {
+    name: "Lovable",
+    category: "Productivity",
+    icon: "/lovable.webp",
+    href: "https://lovable.dev",
+  },
+  {
+    name: "Windsurf",
+    category: "IDE",
+    icon: "/windsurf.webp",
+    href: "https://codeium.com/windsurf",
+  },
+  {
+    name: "Perplexity",
+    category: "Research",
+    icon: "/perplexity.webp",
+    href: "https://perplexity.ai",
+  },
+];
+
+
+export default function ToolsPage(){
+    return(
+       <div className={toolsPageStyles.pageContainer}>
+        <div className={toolsPageStyles.contentContainer}>
+            <div className={toolsPageStyles.headerContainer}>
+                <h1 className={toolsPageStyles.headerTitle}>
+                    Shovels
+                </h1>
+                <p className={toolsPageStyles.headerSubtitle}>
+                    Tools I frequently use to make Life easier
+                </p>
+
+            </div>
+            <div className={toolsPageStyles.toolsGrid}>
+                {
+                    tools.map((tools)=>(
+                        <CometCard key={tools.name}>
+                            <Link
+                            href={tools.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className={toolsPageStyles.toolCardLink}
+                            style={{
+                                transformStyle: "preserve-3d"
+                            }}
+                            
+                            >
+                                <div className={toolsPageStyles.toolIconContainer}>
+                                    <Image
+                                    src={tools.icon}
+                                    alt={`${tools.name} logo`}
+                                    width={56}
+                                    height={56}
+                                    className={toolsPageStyles.toolIcon}
+                                    
+                                     />
+
+                                </div>
+                                <div className={toolsPageStyles.toolTextContainer}>
+                                    <h3 className={toolsPageStyles.toolName}>
+                                        {tools.name}
+
+                                    </h3>
+                                    <p className={toolsPageStyles.toolCategory}>
+                                        {tools.category}
+                                    </p>
+
+                                </div>
+                            
+                            </Link>
+
+                        </CometCard>
+                    ))
+                }
+
+            </div>
+        </div>
+
+       </div>
     );
 }
