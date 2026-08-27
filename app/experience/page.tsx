@@ -17,7 +17,7 @@ export default function TimelineDemo() {
 
   const data = [
     {
-      title: "2023 - 2024",
+      title: "2024 - Present",
       content: (
         <div className={s.itemContainer}>
 
@@ -28,15 +28,15 @@ export default function TimelineDemo() {
 
             <div>
               <h3 className={s.contentTitle}>
-                Software Developer / Tutor
+                Software Developer & Mobile Developer - Padii
               </h3>
 
               <p className={s.contentSubtitle}>
-                Building SaaS Products & Teaching Technology
+               working with both Content Management <br/>Systems (CMS) and custom solutions.
               </p>
 
               <p className={s.contentSubtitle}>
-                Hybrid
+                Remote
               </p>
             </div>
           </div>
@@ -44,24 +44,25 @@ export default function TimelineDemo() {
           <ul className={s.list}>
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Built SaaS products for startups and businesses
+              Developed and maintained mobile applications using Java,<br/> focusing on performance optimization and seamless user experience.
             </li>
 
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Developed payment and business management applications
+             Assisted in website maintenance, <br/>troubleshooting, and optimization 
             </li>
 
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Taught programming and software development
+              Implemented core features such as user authentication, course enrollment,<br/> and progress tracking, aligning the LMS with business goals
             </li>
           </ul>
 
           <div className={s.techBadgesContainer}>
-            <span className={s.techBadge}>React</span>
-            <span className={s.techBadge}>Flutter</span>
-            <span className={s.techBadge}>Firebase</span>
+            <span className={s.techBadge}>Php</span>
+            <span className={s.techBadge}>Java</span>
+            <span className={s.techBadge}>Supabase</span>
+            <span className={s.techBadge}>TypeScript</span>
           </div>
 
         </div>
@@ -80,15 +81,15 @@ export default function TimelineDemo() {
 
             <div>
               <h3 className={s.contentTitle}>
-                Full-Stack Software Developer
+               Software Developer & Instructor - Opus Ltd
               </h3>
 
               <p className={s.contentSubtitle}>
-                SaaS, Web Applications & Digital Products
+               Designed, developed, and deployed <br/>scalable web applications using PHP, Laravel and Flutter
               </p>
 
               <p className={s.contentSubtitle}>
-                Hybrid
+                Onsite
               </p>
             </div>
           </div>
@@ -96,23 +97,23 @@ export default function TimelineDemo() {
           <ul className={s.list}>
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Developed full-stack web applications
+              Conducted one-on-one and group tutoring sessions.
             </li>
 
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Designed REST APIs and database architectures
+             Delivered technical workshops on modern frameworks
             </li>
 
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Worked with startups to turn ideas into production applications
+              Guided Student on writing clean coding, version control (Git), debugging, and project structuring.
             </li>
           </ul>
 
           <div className={s.techBadgesContainer}>
-            <span className={s.techBadge}>Next.js</span>
-            <span className={s.techBadge}>Node.js</span>
+            <span className={s.techBadge}>Php</span>
+            <span className={s.techBadge}>Cms</span>
             <span className={s.techBadge}>Laravel</span>
             <span className={s.techBadge}>MySQL</span>
           </div>
@@ -122,7 +123,7 @@ export default function TimelineDemo() {
     },
 
     {
-      title: "2025 - 2026",
+      title: "2022 - 2024",
       content: (
         <div className={s.itemContainer}>
 
@@ -133,11 +134,11 @@ export default function TimelineDemo() {
 
             <div>
               <h3 className={s.contentTitle}>
-                Full-Stack Developer
+               Web Developer - Jebstrut Ltd 
               </h3>
 
               <p className={s.contentSubtitle}>
-                AI Products, SaaS & Automation
+                Designed and maintained websites using <br/>Content Management Systems (CMS).
               </p>
 
               <p className={s.contentSubtitle}>
@@ -149,26 +150,26 @@ export default function TimelineDemo() {
           <ul className={s.list}>
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Built AI-powered SaaS applications
+              Implemented backup and data integrity <br/>systems to safeguard company information.
             </li>
 
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Integrated AI SDKs and conversational AI systems
+              Conducted thorough testing and debugging to optimize <br/>performance and guarantee a seamless user experience.
             </li>
 
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Built and deployed production applications using modern cloud infrastructure
+            Provided support, enhancing functionality<br/> and ensuring reliability for business operations.
             </li>
           </ul>
 
           <div className={s.techBadgesContainer}>
-            <span className={s.techBadge}>TypeScript</span>
-            <span className={s.techBadge}>Next.js</span>
-            <span className={s.techBadge}>Convex</span>
-            <span className={s.techBadge}>AWS</span>
-            <span className={s.techBadge}>Vercel</span>
+            <span className={s.techBadge}>Php</span>
+            <span className={s.techBadge}>React</span>
+            <span className={s.techBadge}>Cms</span>
+            <span className={s.techBadge}>Wordpress</span>
+            <span className={s.techBadge}>Plugins</span>
           </div>
 
         </div>
@@ -176,7 +177,7 @@ export default function TimelineDemo() {
     },
 
     {
-      title: "2026 - Present",
+      title: "2020 - 2023",
       content: (
         <div className={s.itemContainer}>
 
@@ -187,15 +188,15 @@ export default function TimelineDemo() {
 
             <div>
               <h3 className={s.contentTitle}>
-                Software Engineer
+                Web Development Intern - Dovetech
               </h3>
 
               <p className={s.contentSubtitle}>
-                AI, SaaS & Scalable Digital Products
+               working with both Content Management <br/>Systems (CMS) and custom solutions
               </p>
 
               <p className={s.contentSubtitle}>
-                Remote
+              Onsite
               </p>
             </div>
           </div>
@@ -203,26 +204,26 @@ export default function TimelineDemo() {
           <ul className={s.list}>
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Building scalable SaaS and AI-powered applications
+               Designed and developed responsive websites
             </li>
 
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Designing modern full-stack architectures
+               Assisted in website maintenance, <br/>troubleshooting, and optimization 
             </li>
 
             <li className={s.listItem}>
               <span className={s.bulletBlue} />
-              Working with startups to develop and launch digital products
+               Collaborated with senior developers to <br/>understand best practices in frontend and backend development
             </li>
           </ul>
 
           <div className={s.techBadgesContainer}>
-            <span className={s.techBadge}>Next.js</span>
-            <span className={s.techBadge}>TypeScript</span>
-            <span className={s.techBadge}>AI SDK</span>
-            <span className={s.techBadge}>AWS</span>
-            <span className={s.techBadge}>Docker</span>
+            <span className={s.techBadge}>Html</span>
+            <span className={s.techBadge}>Css</span>
+            <span className={s.techBadge}>Cms</span>
+            <span className={s.techBadge}>Javascript</span>
+            <span className={s.techBadge}>Wordpress</span>
           </div>
 
         </div>
